@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nooralharamain Travel Agency - Customer Database</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <h1>🕋 Nooralharamain Travel Agency</h1>
+    <h2>د نورالحرمین د معتمیرینو د ثبت او راجیټر پروسه</h2>
+  </header>
+
+  <main class="container">
+    <section class="form-section">
+      <h3><i class="ri-user-add-line"></i>  Customer Info | د معتمر معلومات</h3>
+      <form id="customerForm">
+        <input type="hidden" id="editIndex" />
+        <div class="input-group">
+          <label>Name Last Name |   نوم او تخلص:</label>
+          <input type="text" id="name" required />
+        </div>
+        <div class="input-group">
+          <label>Phone Number | د تلیفون شمېره:</label>
+          <input type="text" id="phone" required />
+        </div>
+        <div class="input-group">
+          <label>Passport Number | د پاسپورټ شمېره:</label>
+          <input type="text" id="passport" required />
+        </div>
+        <div class="input-group">
+          <label>Customer Introducer |د معتمر معرفی کونکی:</label>
+          <input type="text" id="introducer" required />
+        </div>
+        <div class="input-group">
+          <label>Passport Taking Time | د پاسپورټ اخیستلو نیټه:</label>
+          <input type="text" id="passportTime" placeholder="e.g., 2025-12-15" />
+        </div>
+        <button type="submit" class="btn-save">
+          <i class="ri-save-3-fill"></i> Save / خوندي کول
+        </button>
+      </form>
+    </section>
+
+    <section class="search-section">
+      <input type="text" id="search" placeholder="🔍 Search customer... | د مشتری لټون" />
+    </section>
+
+    <div class="counter">
+      <h3><i class="ri-team-fill"></i> Total Customers: <span id="customerCount">0</span></h3>
+    </div>
+
+    <table id="customerTable">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Name | نوم</th>
+          <th>Phone | تلیفون</th>
+          <th>Passport | پاسپورټ</th>
+          <th>Introducer | معرفي کوونکی</th>
+          <th>Passport Time | د پاسپورټ وخت</th>
+          <th>Edit | سمول</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </main>
+
+  <footer>
+    <p>🌍 Powered by <strong>Hanzala Khan</strong> | Nooralharamain Travel Agency</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
